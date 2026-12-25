@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Gurkamalpreet Singh — Software Engineer" />
 
-<img src="./assets/typing.svg" width="100%" alt="Building scalable cloud-native systems" />
+<img src="./assets/typing-v2.svg" width="100%" alt="Building scalable cloud-native systems" />
 
 <br/>
 
