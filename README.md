@@ -28,8 +28,15 @@
 
 <img src="https://streak-stats.demolab.com/?user=Gurkamxl&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" alt="Streak" />
 
-<img src="https://ghchart.rshah.org/3fb950/Gurkamxl" width="100%" alt="Contribution chart" />
+<img src="./assets/snake-v7.svg" width="100%" alt="Contribution snake game" />
 
+</div>
+
+<img src="./assets/divider-v7.svg" width="100%" alt="" />
+
+## `> skill levels`
+<div align="center">
+<img src="./assets/skills-v7.svg" width="100%" alt="Skill levels" />
 </div>
 
 ## `> credentials`
