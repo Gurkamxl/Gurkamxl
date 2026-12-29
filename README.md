@@ -32,6 +32,11 @@
 <img src="./assets/city3d-v26.svg" width="100%" alt="3D contribution city" />
 </div>
 
+## `> achievements`
+<div align="center">
+<img src="./assets/achievements-v27.svg" width="100%" alt="Achievements" />
+</div>
+
 <details>
 <summary>🎮 easter egg — click if curious</summary>
 
