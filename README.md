@@ -22,7 +22,7 @@
 
 ## `> stack`
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,python,rust,react,nextjs,tailwind,nodejs,postgres,supabase,aws,gcp,docker,kubernetes,git,githubactions,linux,vercel&theme=dark&perline=9" alt="Stack" />
+<img src="./assets/stack-v18.svg" width="100%" alt="Stack" />
 </div>
 
 ## `> telemetry`
