@@ -11,10 +11,9 @@
 </div>
 
 ## `> now`
-- 🔭 Building live products and a motion-heavy portfolio
-- 🌱 Deepening cloud architecture, system design and applied AI
-- 💼 Open to software engineering roles and freelance product builds
-- 💬 Ask me about cloud, full-stack apps, dashboards and automation
+<div align="center">
+<img src="./assets/now-v17.svg" width="100%" alt="Now" />
+</div>
 
 ## `> terminal`
 <div align="center">
