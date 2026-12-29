@@ -16,6 +16,11 @@
 - 💼 Open to software engineering roles and freelance product builds
 - 💬 Ask me about cloud, full-stack apps, dashboards and automation
 
+## `> terminal`
+<div align="center">
+<img src="./assets/terminal-v8.svg" width="100%" alt="Terminal" />
+</div>
+
 ## `> stack`
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,js,python,rust,react,nextjs,tailwind,nodejs,postgres,supabase,aws,gcp,docker,kubernetes,git,githubactions,linux,vercel&theme=dark&perline=9" alt="Stack" />
@@ -39,12 +44,24 @@
 <img src="./assets/skills-v7.svg" width="100%" alt="Skill levels" />
 </div>
 
+## `> skyline`
+<div align="center">
+<img src="./assets/skyline-v8.svg" width="100%" alt="Contribution skyline" />
+</div>
+
+## `> achievements`
+<div align="center">
+<img src="./assets/trophies-v8.svg" width="100%" alt="Achievements" />
+</div>
+
 ## `> credentials`
 🏅 Oracle GenAI Professional · Oracle Vector Search Professional · Google Cloud Digital Leader · HackerRank SQL
 
 ## `> daily`
 <div align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily quote" />
+
+<img src="https://readme-jokes.vercel.app/api?theme=dark" alt="Dev joke" />
 </div>
 
 <details>
