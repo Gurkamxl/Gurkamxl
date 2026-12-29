@@ -2,11 +2,11 @@
 
 <img src="./assets/neofetch-v16.svg" width="100%" alt="Gurkamalpreet Singh" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=760&lines=whoami+%3E+software+engineer;building+cloud+systems+%26+full-stack+products;applied+AI+%2B+automation;open+to+opportunities" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=A3E635&center=true&vCenter=true&width=760&lines=whoami+%3E+software+engineer;building+cloud+systems+%26+full-stack+products;applied+AI+%2B+automation;open+to+opportunities" alt="Typing intro" />
 
-<img src="https://komarev.com/ghpvc/?username=Gurkamxl&style=flat-square&color=3fb950&label=PROFILE+VIEWS" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Gurkamxl?style=flat-square&color=0d1117&labelColor=21262d&logo=github" alt="Followers" />
-<img src="https://img.shields.io/badge/status-open%20to%20work-3fb950?style=flat-square" alt="Open to work" />
+<img src="https://komarev.com/ghpvc/?username=Gurkamxl&style=flat-square&color=a3e635&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Gurkamxl?style=flat-square&color=000000&labelColor=262626&logo=github" alt="Followers" />
+<img src="https://img.shields.io/badge/status-open%20to%20work-a3e635?style=flat-square" alt="Open to work" />
 
 </div>
 
@@ -27,28 +27,9 @@
 
 ## `> telemetry`
 <div align="center">
-
 <img src="./assets/telemetry-v22.svg" width="100%" alt="Telemetry" />
-
 <img src="./assets/snake-v22.svg" width="100%" alt="Contribution snake game" />
-
-</div>
-
-<img src="./assets/divider-v7.svg" width="100%" alt="" />
-
-## `> skill levels`
-<div align="center">
-<img src="./assets/skills-v22.svg" width="100%" alt="Skill levels" />
-</div>
-
-## `> skyline`
-<div align="center">
 <img src="./assets/skyline-v22.svg" width="100%" alt="Contribution skyline" />
-</div>
-
-## `> achievements`
-<div align="center">
-<img src="./assets/trophies-v22.svg" width="100%" alt="Achievements" />
 </div>
 
 <details>
@@ -61,8 +42,8 @@ Portfolio worlds are loading: terminal, 3D, retro. See you there. 🐱
 ## `> connect`
 <div align="center">
 
-<a href="https://github.com/Gurkamxl"><img src="https://img.shields.io/badge/GitHub-Gurkamxl-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/Gurkamxl/Gurkamxl/issues/new?title=Ask%20me%20anything"><img src="https://img.shields.io/badge/Ask%20Me-Anything-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything" /></a>
+<a href="https://github.com/Gurkamxl"><img src="https://img.shields.io/badge/GitHub-Gurkamxl-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/Gurkamxl/Gurkamxl/issues/new?title=Ask%20me%20anything"><img src="https://img.shields.io/badge/Ask%20Me-Anything-a3e635?style=for-the-badge&logo=github&logoColor=black" alt="Ask me anything" /></a>
 
 <img src="./assets/connect-v22.svg" width="100%" alt="Connect" />
 
