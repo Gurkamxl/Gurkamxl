@@ -28,7 +28,7 @@
 ## `> telemetry`
 <div align="center">
 <img src="./assets/telemetry-v22.svg" width="100%" alt="Telemetry" />
-<img src="./assets/snake-v23.svg" width="100%" alt="Contribution snake game" />
+<img src="./assets/snake-v24.svg" width="100%" alt="Contribution snake game" />
 <img src="./assets/skyline-v22.svg" width="100%" alt="Contribution skyline" />
 </div>
 
