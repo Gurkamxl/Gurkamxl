@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<rect width="1200" height="430" fill="#071426"/>
+<text x="40" y="42" font-family="Consolas,monospace" font-size="22" fill="#38bdf8">$ telemetry --live</text>
+<circle cx="1120" cy="34" r="8" fill="#3fb950"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+<text x="1085" y="42" font-family="Consolas,monospace" font-size="18" fill="#3fb950">LIVE</text>
+<g><circle cx="190" cy="190" r="105" fill="none" stroke="#262626" stroke-width="14"/>
+ <circle cx="190" cy="190" r="105" fill="none" stroke="#38bdf8" stroke-width="14" stroke-linecap="round" stroke-dasharray="540.9822549481623 659.7344572538566" transform="rotate(-90 190 190)"><animate attributeName="stroke-dasharray" values="0 659.7344572538566;540.9822549481623 659.7344572538566" dur="1.4s" fill="freeze"/></circle>
+ <text x="190" y="202" text-anchor="middle" font-family="Segoe UI,Arial" font-size="40" font-weight="900" fill="#f9fafb">708</text>
+ <text x="190" y="333" text-anchor="middle" font-family="Consolas,monospace" font-size="18" fill="#38bdf8">CONTRIBUTIONS</text></g>
+<g><circle cx="470" cy="190" r="105" fill="none" stroke="#262626" stroke-width="14"/>
+ <circle cx="470" cy="190" r="105" fill="none" stroke="#fb923c" stroke-width="14" stroke-linecap="round" stroke-dasharray="277.08847204661976 659.7344572538566" transform="rotate(-90 470 190)"><animate attributeName="stroke-dasharray" values="0 659.7344572538566;277.08847204661976 659.7344572538566" dur="1.4s" fill="freeze"/></circle>
+ <text x="470" y="202" text-anchor="middle" font-family="Segoe UI,Arial" font-size="40" font-weight="900" fill="#f9fafb">5</text>
+ <text x="470" y="333" text-anchor="middle" font-family="Consolas,monospace" font-size="18" fill="#fb923c">CURRENT STREAK</text></g>
+<g><circle cx="750" cy="190" r="105" fill="none" stroke="#262626" stroke-width="14"/>
+ <circle cx="750" cy="190" r="105" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" stroke-dasharray="626.7477343911637 659.7344572538566" transform="rotate(-90 750 190)"><animate attributeName="stroke-dasharray" values="0 659.7344572538566;626.7477343911637 659.7344572538566" dur="1.4s" fill="freeze"/></circle>
+ <text x="750" y="202" text-anchor="middle" font-family="Segoe UI,Arial" font-size="40" font-weight="900" fill="#f9fafb">12</text>
+ <text x="750" y="333" text-anchor="middle" font-family="Consolas,monospace" font-size="18" fill="#60a5fa">LONGEST STREAK</text></g>
+<g font-family="Consolas,monospace" font-size="20">
+<text x="930" y="105" fill="#f472b6">LANGUAGES</text>
+<text x="930" y="150" fill="#f9fafb">● Rust 93%</text>
+<rect x="930" y="162" width="230" height="10" rx="5" fill="#262626"/><rect x="930" y="162" width="214" height="10" rx="5" fill="#dea584"><animate attributeName="width" values="0;214" dur="1.2s" fill="freeze"/></rect>
+<text x="930" y="215" fill="#f9fafb">● HTML 4%</text>
+<text x="930" y="260" fill="#f9fafb">● CSS 1% · JS 1%</text>
+<text x="930" y="320" fill="#9ca3af">repos 8 · followers 5</text>
+<text x="930" y="355" fill="#9ca3af">certs 4 · since 2023</text>
+</g>
+<text x="40" y="405" font-family="Consolas,monospace" font-size="16" fill="#6b7280">mission control · all systems shipping</text>
+</svg>

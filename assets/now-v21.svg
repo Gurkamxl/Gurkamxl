@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310"><rect width="1200" height="310" fill="#1a1207"/><text x="40" y="38" font-family="Consolas,monospace" font-size="22" fill="#f59e0b">$ now --status</text><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.0s" fill="freeze"/>
+ <rect x="40" y="60" width="265" height="210" rx="16" fill="#0a0a0a" stroke="#f59e0b"/>
+ <rect x="40" y="60" width="265" height="8" rx="4" fill="#f59e0b"><animate attributeName="width" values="0;265" dur="0.8s" begin="0.0s" fill="freeze"/></rect>
+ <text x="68" y="125" font-size="42">🔭</text>
+ <text x="68" y="168" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#f59e0b">BUILDING</text>
+ <text x="68" y="205" font-family="Segoe UI,Arial" font-size="19" fill="#f9fafb">Live products +</text>
+ <text x="68" y="233" font-family="Segoe UI,Arial" font-size="19" fill="#9ca3af">motion-heavy portfolio</text>
+ <circle cx="275" cy="95" r="6" fill="#f59e0b"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.18s" fill="freeze"/>
+ <rect x="325" y="60" width="265" height="210" rx="16" fill="#0a0a0a" stroke="#3fb950"/>
+ <rect x="325" y="60" width="265" height="8" rx="4" fill="#3fb950"><animate attributeName="width" values="0;265" dur="0.8s" begin="0.18s" fill="freeze"/></rect>
+ <text x="353" y="125" font-size="42">🌱</text>
+ <text x="353" y="168" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#3fb950">LEARNING</text>
+ <text x="353" y="205" font-family="Segoe UI,Arial" font-size="19" fill="#f9fafb">Cloud architecture,</text>
+ <text x="353" y="233" font-family="Segoe UI,Arial" font-size="19" fill="#9ca3af">system design, applied AI</text>
+ <circle cx="560" cy="95" r="6" fill="#3fb950"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" begin="0.3s" repeatCount="indefinite"/></circle></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.36s" fill="freeze"/>
+ <rect x="610" y="60" width="265" height="210" rx="16" fill="#0a0a0a" stroke="#fb923c"/>
+ <rect x="610" y="60" width="265" height="8" rx="4" fill="#fb923c"><animate attributeName="width" values="0;265" dur="0.8s" begin="0.36s" fill="freeze"/></rect>
+ <text x="638" y="125" font-size="42">💼</text>
+ <text x="638" y="168" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#fb923c">OPEN TO</text>
+ <text x="638" y="205" font-family="Segoe UI,Arial" font-size="19" fill="#f9fafb">Software roles +</text>
+ <text x="638" y="233" font-family="Segoe UI,Arial" font-size="19" fill="#9ca3af">freelance product builds</text>
+ <circle cx="845" cy="95" r="6" fill="#fb923c"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></circle></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.54s" fill="freeze"/>
+ <rect x="895" y="60" width="265" height="210" rx="16" fill="#0a0a0a" stroke="#60a5fa"/>
+ <rect x="895" y="60" width="265" height="8" rx="4" fill="#60a5fa"><animate attributeName="width" values="0;265" dur="0.8s" begin="0.54s" fill="freeze"/></rect>
+ <text x="923" y="125" font-size="42">💬</text>
+ <text x="923" y="168" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#60a5fa">ASK ME</text>
+ <text x="923" y="205" font-family="Segoe UI,Arial" font-size="19" fill="#f9fafb">Cloud, full-stack,</text>
+ <text x="923" y="233" font-family="Segoe UI,Arial" font-size="19" fill="#9ca3af">dashboards, automation</text>
+ <circle cx="1130" cy="95" r="6" fill="#60a5fa"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle></g></svg>
