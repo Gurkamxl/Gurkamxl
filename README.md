@@ -17,7 +17,7 @@
 
 ## `> terminal`
 <div align="center">
-<img src="./assets/terminal-v8.svg" width="100%" alt="Terminal" />
+<img src="./assets/terminal-v20.svg" width="100%" alt="Terminal" />
 </div>
 
 ## `> stack`
@@ -30,7 +30,7 @@
 
 <img src="./assets/telemetry-v19.svg" width="100%" alt="Telemetry" />
 
-<img src="./assets/snake-v7.svg" width="100%" alt="Contribution snake game" />
+<img src="./assets/snake-v20.svg" width="100%" alt="Contribution snake game" />
 
 </div>
 
@@ -38,28 +38,24 @@
 
 ## `> skill levels`
 <div align="center">
-<img src="./assets/skills-v7.svg" width="100%" alt="Skill levels" />
+<img src="./assets/skills-v20.svg" width="100%" alt="Skill levels" />
 </div>
 
 ## `> skyline`
 <div align="center">
-<img src="./assets/skyline-v8.svg" width="100%" alt="Contribution skyline" />
+<img src="./assets/skyline-v20.svg" width="100%" alt="Contribution skyline" />
 </div>
 
 ## `> achievements`
 <div align="center">
-<img src="./assets/trophies-v8.svg" width="100%" alt="Achievements" />
+<img src="./assets/trophies-v20.svg" width="100%" alt="Achievements" />
 </div>
 
 ## `> credentials`
-🏅 Oracle GenAI Professional · Oracle Vector Search Professional · Google Cloud Digital Leader · HackerRank SQL
-
-## `> daily`
 <div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily quote" />
-
-<img src="https://readme-jokes.vercel.app/api?theme=dark" alt="Dev joke" />
+<img src="./assets/credentials-v20.svg" width="100%" alt="Credentials" />
 </div>
+
 
 <details>
 <summary>🎮 easter egg — click if curious</summary>
@@ -74,6 +70,6 @@ Portfolio worlds are loading: terminal, 3D, retro. See you there. 🐱
 <a href="https://github.com/Gurkamxl"><img src="https://img.shields.io/badge/GitHub-Gurkamxl-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/Gurkamxl/Gurkamxl/issues/new?title=Ask%20me%20anything"><img src="https://img.shields.io/badge/Ask%20Me-Anything-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything" /></a>
 
-`design → build → deploy → measure → improve`
+<img src="./assets/connect-v20.svg" width="100%" alt="Connect" />
 
 </div>
