@@ -29,7 +29,7 @@
 <div align="center">
 <img src="./assets/telemetry-v22.svg" width="100%" alt="Telemetry" />
 <img src="./assets/snake-v25.svg" width="100%" alt="Contribution snake game" />
-<img src="./assets/skyline-v22.svg" width="100%" alt="Contribution skyline" />
+<img src="./assets/city3d-v26.svg" width="100%" alt="3D contribution city" />
 </div>
 
 <details>
