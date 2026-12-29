@@ -12,25 +12,25 @@
 
 ## `> now`
 <div align="center">
-<img src="./assets/now-v17.svg" width="100%" alt="Now" />
+<img src="./assets/now-v22.svg" width="100%" alt="Now" />
 </div>
 
 ## `> terminal`
 <div align="center">
-<img src="./assets/terminal-v20.svg" width="100%" alt="Terminal" />
+<img src="./assets/terminal-v22.svg" width="100%" alt="Terminal" />
 </div>
 
 ## `> stack`
 <div align="center">
-<img src="./assets/stack-v18.svg" width="100%" alt="Stack" />
+<img src="./assets/stack-v22.svg" width="100%" alt="Stack" />
 </div>
 
 ## `> telemetry`
 <div align="center">
 
-<img src="./assets/telemetry-v19.svg" width="100%" alt="Telemetry" />
+<img src="./assets/telemetry-v22.svg" width="100%" alt="Telemetry" />
 
-<img src="./assets/snake-v20.svg" width="100%" alt="Contribution snake game" />
+<img src="./assets/snake-v22.svg" width="100%" alt="Contribution snake game" />
 
 </div>
 
@@ -38,17 +38,17 @@
 
 ## `> skill levels`
 <div align="center">
-<img src="./assets/skills-v20.svg" width="100%" alt="Skill levels" />
+<img src="./assets/skills-v22.svg" width="100%" alt="Skill levels" />
 </div>
 
 ## `> skyline`
 <div align="center">
-<img src="./assets/skyline-v20.svg" width="100%" alt="Contribution skyline" />
+<img src="./assets/skyline-v22.svg" width="100%" alt="Contribution skyline" />
 </div>
 
 ## `> achievements`
 <div align="center">
-<img src="./assets/trophies-v20.svg" width="100%" alt="Achievements" />
+<img src="./assets/trophies-v22.svg" width="100%" alt="Achievements" />
 </div>
 
 <details>
@@ -64,6 +64,6 @@ Portfolio worlds are loading: terminal, 3D, retro. See you there. 🐱
 <a href="https://github.com/Gurkamxl"><img src="https://img.shields.io/badge/GitHub-Gurkamxl-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/Gurkamxl/Gurkamxl/issues/new?title=Ask%20me%20anything"><img src="https://img.shields.io/badge/Ask%20Me-Anything-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything" /></a>
 
-<img src="./assets/connect-v20.svg" width="100%" alt="Connect" />
+<img src="./assets/connect-v22.svg" width="100%" alt="Connect" />
 
 </div>
