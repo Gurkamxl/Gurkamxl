@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/neofetch-v11.svg" width="100%" alt="Gurkamalpreet Singh" />
+<img src="./assets/neofetch-v12.svg" width="100%" alt="Gurkamalpreet Singh" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=760&lines=whoami+%3E+software+engineer;building+cloud+systems+%26+full-stack+products;applied+AI+%2B+automation;open+to+opportunities" alt="Typing intro" />
 
