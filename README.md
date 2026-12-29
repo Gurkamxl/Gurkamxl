@@ -34,7 +34,7 @@
 
 ## `> achievements`
 <div align="center">
-<img src="./assets/achievements-v27.svg" width="100%" alt="Achievements" />
+<img src="./assets/achievements-v28.svg" width="100%" alt="Achievements" />
 </div>
 
 <details>
