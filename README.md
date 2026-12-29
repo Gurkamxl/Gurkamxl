@@ -51,12 +51,6 @@
 <img src="./assets/trophies-v20.svg" width="100%" alt="Achievements" />
 </div>
 
-## `> credentials`
-<div align="center">
-<img src="./assets/credentials-v20.svg" width="100%" alt="Credentials" />
-</div>
-
-
 <details>
 <summary>🎮 easter egg — click if curious</summary>
 
