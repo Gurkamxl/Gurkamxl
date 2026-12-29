@@ -19,8 +19,8 @@
 
 <img src="./assets/sec3-v4.svg" width="100%" alt="03 telemetry" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Gurkamxl&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=FFB800&icon_color=FF6A00&text_color=FFFFFF" alt="GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gurkamxl&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=FFB800&text_color=FFFFFF" alt="Top languages" />
+
+<img src="./assets/stats-v5.svg" width="100%" alt="GitHub stats" />
 
 <img src="https://streak-stats.demolab.com/?user=Gurkamxl&theme=dark&hide_border=true&background=00000000&ring=FF6A00&fire=FFB800&currStreakLabel=FFB800" alt="GitHub streak" />
 

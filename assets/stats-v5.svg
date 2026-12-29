@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<g font-family="Segoe UI,Arial">
+<text x="60" y="55" font-size="28" font-weight="700" fill="#ffb800">GitHub Stats</text>
+<g font-size="24" fill="#eeeeee">
+<text x="60" y="115">⭐ Total Stars Earned</text><text x="520" y="115" font-weight="700">0</text>
+<text x="60" y="165">◷ Total Contributions</text><text x="520" y="165" font-weight="700">699</text>
+<text x="60" y="215">⑂ Public Repositories</text><text x="520" y="215" font-weight="700">5</text>
+<text x="60" y="265">👥 Followers</text><text x="520" y="265" font-weight="700">5</text>
+</g>
+<text x="700" y="55" font-size="28" font-weight="700" fill="#ffb800">Most Used Languages</text>
+<rect x="700" y="85" width="440" height="14" rx="7" fill="#2a2a2a"/>
+<rect x="700" y="85" width="410" height="14" rx="7" fill="#dea584"><animate attributeName="width" values="0;410" dur="1.6s" fill="freeze"/></rect>
+<g font-size="22" fill="#eeeeee">
+<circle cx="712" cy="145" r="8" fill="#dea584"/><text x="732" y="153">Rust 93.19%</text>
+<circle cx="712" cy="195" r="8" fill="#e34c26"/><text x="732" y="203">HTML 4.44%</text>
+<circle cx="950" cy="145" r="8" fill="#563d7c"/><text x="970" y="153">CSS 1.26%</text>
+<circle cx="950" cy="195" r="8" fill="#f1e05a"/><text x="970" y="203">JavaScript 1.11%</text>
+</g>
+</g></svg>
