@@ -28,9 +28,7 @@
 ## `> telemetry`
 <div align="center">
 
-<img src="./assets/stats-v5.svg" width="100%" alt="GitHub stats" />
-
-<img src="https://streak-stats.demolab.com/?user=Gurkamxl&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" alt="Streak" />
+<img src="./assets/telemetry-v19.svg" width="100%" alt="Telemetry" />
 
 <img src="./assets/snake-v7.svg" width="100%" alt="Contribution snake game" />
 
