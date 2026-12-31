@@ -27,7 +27,7 @@
 
 ## `> telemetry`
 <div align="center">
-<img src="./assets/telemetry-v22.svg" width="100%" alt="Telemetry" />
+<img src="./assets/dashboard-v29.svg" width="100%" alt="Professional telemetry dashboard" />
 <img src="./assets/snake-v25.svg" width="100%" alt="Contribution snake game" />
 <img src="./assets/city3d-v26.svg" width="100%" alt="3D contribution city" />
 </div>
@@ -47,8 +47,10 @@ Portfolio worlds are loading: terminal, 3D, retro. See you there. 🐱
 ## `> connect`
 <div align="center">
 
-<a href="https://github.com/Gurkamxl"><img src="https://img.shields.io/badge/GitHub-Gurkamxl-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/Gurkamxl/Gurkamxl/issues/new?title=Ask%20me%20anything"><img src="https://img.shields.io/badge/Ask%20Me-Anything-a3e635?style=for-the-badge&logo=github&logoColor=black" alt="Ask me anything" /></a>
+<a href="https://portfolio-murex-eta-90.vercel.app/?welcome=1"><img src="https://img.shields.io/badge/Portfolio-Live-a3e635?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/gurkamal-preet-singh-410b91249"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:gurkamal556880@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-262626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://portfolio-murex-eta-90.vercel.app/Gurkamalpreet-Singh-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-a3e635?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="Resume" /></a>
 
 <img src="./assets/connect-v22.svg" width="100%" alt="Connect" />
 
